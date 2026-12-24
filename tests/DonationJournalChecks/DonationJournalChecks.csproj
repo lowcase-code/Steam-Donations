@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/DonationJournal/DonationJournal.csproj" />
+    <Reference Include="ArchiSteamFarm"><HintPath>../../runtime/asf/ArchiSteamFarm.dll</HintPath></Reference>
+    <Reference Include="SteamKit2"><HintPath>../../runtime/asf/SteamKit2.dll</HintPath></Reference>
+    <Content Include="../../runtime/asf/*.dll" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

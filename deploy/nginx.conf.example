@@ -1,0 +1,9 @@
+# Include in an existing HTTPS server block serving your own domain.
+# Keep TLS configuration and other server-specific settings outside this example.
+location = /donate {
+    proxy_pass http://127.0.0.1:5088/donate;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_cache off;
+}
+# Leave /health and the root endpoint private unless needed.
