@@ -106,4 +106,12 @@ Original application and receipt-check code preserved from the owner's local pro
 
 ## Third-party software
 
-ArchiSteamFarm is a separate upstream project (Apache-2.0). Its binaries and source are intentionally not committed; retrieve the pinned release via the setup helpers. See [UPSTREAM.md](UPSTREAM.md) and the [upstream project](https://github.com/JustArchiNET/ArchiSteamFarm). The project owner has not specified a license for the custom source; public visibility is not in itself an open-source license.
+ArchiSteamFarm is a separate upstream project (Apache-2.0). Its binaries and source are intentionally not committed; retrieve the pinned release via the setup helpers. See [UPSTREAM.md](UPSTREAM.md) and the [upstream project](https://github.com/JustArchiNET/ArchiSteamFarm).
+
+## License and use
+
+Original project code and documentation are released under the [MIT License](LICENSE). Anyone may use, modify, redistribute, sublicense, or sell this software, including in commercial or closed-source projects. Retain the copyright notice (including the author's GitHub URL) and MIT permission notice in copies or substantial portions of the software.
+
+**Original project author:** [lowcase-code](https://github.com/lowcase-code). A credit in your README or credits page is appreciated.
+
+The MIT grant applies only to original project material that lowcase-code has the right to license. Third-party software, including ArchiSteamFarm (Apache-2.0), remains subject to its own license. See [UPSTREAM.md](UPSTREAM.md). This license does not grant rights to third-party services, trademarks, account data, or Steam items.
